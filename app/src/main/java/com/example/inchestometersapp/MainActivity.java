@@ -50,7 +50,8 @@ public class MainActivity extends AppCompatActivity {
                 double metersResult = 0;
                 String inchesText = mInchesEditText.getText().toString();
                 if (inchesText.isEmpty()) {
-                    // TODO: Toast.makeText() method to show a message to user:
+                    // Toast.makeText method is implemented for showing a message
+                    // if the user did not enter any value:
                     Toast.makeText(MainActivity.this,
                             "Please enter inches",
                             Toast.LENGTH_SHORT).show();
